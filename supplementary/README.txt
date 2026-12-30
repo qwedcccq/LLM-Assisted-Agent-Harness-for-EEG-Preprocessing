@@ -1,9 +1,9 @@
-JBHI Supplementary Material — complete version (Sections S1-S24, 19 pages)
+JBHI Supplementary Material — complete version (Sections S1-S24, 18 pages)
 Repository: https://github.com/qwedcccq/LLM-Assisted-Agent-Harness-for-EEG-Preprocessing
 Path: supplementary/
 
 Files
-  Supplementary_Material_S1-S24.pdf   complete Supplementary Material, 19 pages (2026-12-30 version)
+  Supplementary_Material_S1-S24.pdf   complete Supplementary Material, 18 pages (2026-12-30 version)
   Supplementary_Material_S1-S24.docx  editable source
 
 What is reproduced in the manuscript
