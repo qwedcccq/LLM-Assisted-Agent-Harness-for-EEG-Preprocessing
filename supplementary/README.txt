@@ -39,3 +39,7 @@ Contents (in order)
   S22 Dataset Inputs and Evaluation Protocols
   S23 Automatic Prompt Iteration
   S24 ERP Component Tests
+
+Additional figures
+  Fig. S7  Meta-prompt mechanism and version trajectory of decision prompts (S23)  [redrawn version]
+  Fig. S8  Zoomed view of the decision chain (new; middle band of Fig. 1)
