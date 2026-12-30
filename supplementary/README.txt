@@ -1,20 +1,41 @@
-JBHI 投稿用 —— 完整补充材料（放外部仓库，如 GitHub: qwedcccq/Wan-Zirui）
-（2026-12-30）
+JBHI Supplementary Material — complete version (Sections S1-S24, 19 pages)
+Repository: https://github.com/qwedcccq/LLM-Assisted-Agent-Harness-for-EEG-Preprocessing
+Path: supplementary/
 
-背景：JBHI 的 14 页上限包含参考文献与补充材料（supplementary material 附录于正文
-参考文献之后并计入页数）。因此把补充材料拆成两部分：
+Files
+  Supplementary_Material_S1-S24.pdf   complete Supplementary Material, 19 pages (2026-12-30 version)
+  Supplementary_Material_S1-S24.docx  editable source
 
-  Part A（要点版，3 页，已并入正文 PDF 的参考文献之后，supp_important.pdf）
-      Table S8a   Subject-level paired comparisons（Table 2 的成对检验）
-      Table S13a  FBCSP dataset-level performance（FBCSP 段落数字）
-      Table S20a–c Per-subject accuracy（Table 2 逐被试）
-      Table S21   Cumulative attribution on clean BCI2a recordings（Table 3）
-      Table S24   Component tests on ERP CORE（ERP 端点）
-  正文新增 \section*{Data and Code Availability}，指向本仓库并说明完整补充材料在此。
+What is reproduced in the manuscript
+  The 14-page JBHI limit includes the supplementary material appended after the
+  references. The manuscript appendix (following the references) therefore
+  reproduces, keeping the numbering of the complete version:
+      Table S8a, S13a, S20a-S20c, S21, and S24.
+  All other sections are available only in this complete version.
 
-  Part B（其余全部，放仓库，本目录）
-      Supplementary_Material_S1-S24.pdf   (19 页, 2026-12-30 发布会原则清版)
-      Supplementary_Material_S1-S24.docx  (源文件)
-      涵盖 S1–S7、S8b、S9–S12、S14–S19、S22、S23、Fig. S5、Fig. S7 等。
-
-建议在仓库中的路径：supplementary/ （并与正文 Data and Code Availability 一致）。
+Contents (in order)
+  S1  Decision Prompt Before Revision
+  S2  Thresholds for Prompt Revision and Candidate Evaluation
+  S3  System Instruction of the Meta Prompt
+  S4  Revised Decision Prompt Adopted After Three-Stage Evaluation
+  S5  Example Entries of Context-Indexed Memory
+  S5b Cross-Session Generalization on SHU
+  S6  Comparison of Decision Cost
+  S7  Per-Subject Results Under Condition Injection
+  S8  Supplementary Paired Tests
+  S9  N2pc Amplitude Change and Component-Level ERP Comparisons
+  S10 State Coverage and Reproducibility
+  S11 ERP Waveform and Selection Diagnostics
+  S12 Relative Attainment of the Per-Subject Upper Bound
+  S13 Sensitivity to Decoder Choice (FBCSP)
+  S14 Predefined Front-End Conditioning Action Set for Motor Imagery
+  S15 Notation
+  S16 Domain Prior, Operator Library, and Context-Indexed Memory
+  S17 Decision Configurations Evaluated in the Ablation Analyses
+  S18 Three-Stage Evaluation of Candidate Prompts
+  S19 Measured Comparison Before and After a Prompt Revision
+  S20 Per-Subject Results of the Main Experiment
+  S21 Cumulative Attribution on Clean BCI2a Recordings
+  S22 Dataset Inputs and Evaluation Protocols
+  S23 Automatic Prompt Iteration
+  S24 ERP Component Tests
