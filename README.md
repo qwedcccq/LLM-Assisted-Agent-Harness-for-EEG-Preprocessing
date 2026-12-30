@@ -152,3 +152,14 @@ MIT-licensed (see `LICENSE`). Citation metadata is in `CITATION.cff`; GitHub
 renders a "Cite this repository" button from it. The paper cites this
 repository directly, so `main` is kept as the version of record: cite the
 repository URL, not a tag.
+
+## Supplementary Material
+
+The complete Supplementary Material of the paper (Sections S1–S24) is in
+[`supplementary/`](supplementary/):
+
+- `supplementary/Supplementary_Material_S1-S24.pdf`
+- `supplementary/Supplementary_Material_S1-S24.docx`
+
+Tables S8a, S13a, S20a–S20c, S21, and S24 are also reproduced in the appendix
+of the manuscript; the remaining sections are available here.
